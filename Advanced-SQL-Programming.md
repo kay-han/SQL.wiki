@@ -9,3 +9,4 @@ AS
 SELECT
 (query naming subquery_name);
 ```
+
